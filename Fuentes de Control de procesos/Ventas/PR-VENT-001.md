@@ -2,7 +2,7 @@
 
 Suspensiones Caracas · Dirección de Operaciones → Departamento de Ventas → Gestión de clientes
 
-Versión 0.2 · 18/12/2026 · Borrador parcial para revisión documental y validación operativa.
+Versión 1.0 · 18/12/2026 · Versión documental vigente. Validación operativa pendiente; contenido parcial donde se indica.
 
 Estado del levantamiento: Diagrama parcial · por validar. Aprobador y dueño formal: pendientes de confirmación.
 
@@ -56,7 +56,7 @@ Consultar ficha, sección 2.2, para las diferencias con INT_A, INT_B, cobros, co
 
 ## 7. Diagrama
 
-Modelo editable y lámina: NT-EMP-5-031_Diagramas/VENT-001.bpmn y VENT-001.svg, en la raíz de Ventas. El PDF del paquete contiene los diez modelos. Son borradores sujetos a revisión visual completa, apertura independiente y validación de operación.
+Modelo editable vigente: PR-VENT-001.bpmn, junto a este procedimiento. La lámina VENT-001.svg y el PDF conjunto están en NT-EMP-5-031_Diagramas. La revisión visual completa, apertura independiente y validación operativa siguen pendientes.
 
 ## 8. Indicadores
 
@@ -64,7 +64,9 @@ Sin indicadores, metas o frecuencias aprobados para este procedimiento. Las esti
 
 ## 9. Control de cambios
 
-0.1 · 18/12/2026 · Primera documentación parcial desde la ficha y estructura; sin aprobación operativa.
+0.1 · 18/12/2026 · Primera documentación parcial.
+
+1.0 · 18/12/2026 · Versión documental vigente; modelo editable ubicado junto al procedimiento. Validación operativa pendiente.
 
 ## 10. Anexos y validaciones
 
